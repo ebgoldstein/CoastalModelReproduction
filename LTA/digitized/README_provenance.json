@@ -1,0 +1,60 @@
+{
+  "source_pdf": "LTA/Lorenzo-Trueba and Ashton 2014.pdf",
+  "doi": "10.1002/2013JF002941",
+  "method": "Values read directly in DATA coordinates off rendered figure pages (render_pdf_page at 200-400 dpi, viewed as PNG). Sparse representative points along each published curve. Curves are smooth/monotone, oscillatory (envelope), or U-shaped so eyeballing against gridlines/axes is adequate. Page indices are 0-based.",
+  "series": {
+    "fig6_*.csv": {
+      "page_index_0based": 11,
+      "figure": "Figure 6 - dynamic-equilibrium time series",
+      "params": "K=10000, Qow_max=40, Vd_max=300, alpha_e=0.02, beta=0.001, We=300, He=2, DT=10, zdot=0.002",
+      "panels": "xs, xs_dot, W, alpha, QOW, QSF vs time(0-1000 y)"
+    },
+    "fig7_*.csv": {
+      "page_index_0based": 12,
+      "figure": "Figure 7 - height-drowning time series (6 panels: xs, H, W, alpha, QOW, QSF)",
+      "params": "K=10000, Qow_max=5, Vd_max=100, alpha_e=0.02, beta=0.001, We=300, He=1, DT=10, zdot=0.007",
+      "note": "Table 3 row '5b and 7' lists He=1. Drowns by height at ~280 y; H decreases linearly 1->0."
+    },
+    "fig8_*.csv": {
+      "page_index_0based": 13,
+      "figure": "Figure 8 - width-drowning time series (6 panels: xs, H, W, alpha, QOW, QSF)",
+      "params": "K=1000, Qow_max=80, Vd_max=100, alpha_e=0.02, beta=0.001, We=300, He=1 (see note), DT=10, zdot=0.007",
+      "note": "Table 3 row '5c and 8' PRINTS He=2, but the published H panel of Fig 8 starts at exactly H=1.0 and the width drowns at ~90 y. The model reproduces the published H panel and the ~90 y drowning time ONLY with He=1 (He=2 gives H0=2 and drowning at ~130 y). We treat He=2 in Table 3 as a typo and use He=1, consistent with the neighbouring Fig 7 row. Width drowns to W=0 at ~90-98 y."
+    },
+    "fig9_*.csv": {
+      "page_index_0based": 14,
+      "figure": "Figure 9 - periodic-retreat time series (8 panels: xs, H, W, alpha, QOW, QSF, DB, qt)",
+      "params": "K=10000, Qow_max=100, Vd_max=100, alpha_e=0.015, beta=0.001, We=300, He=2, DT=10, zdot=0.003",
+      "fig9_width.csv / fig9_qow.csv": "pointwise samples of the sawtooth W(t) and square-wave QOW(t)",
+      "fig9_*_env.csv": "two-point (min,max) oscillation envelopes for H (1.985-2.0), alpha (0.012-0.016), QSF (0-22), DB (8.6-9.2), qt (-1 to +3), xs read off the published panels"
+    },
+    "fig10b_*.csv": {
+      "page_index_0based": 14,
+      "figure": "Figure 10b - barrier width over time for points P1-P4",
+      "params": "base z=2mm/y, beta=0.001, Vd_max=100, alpha_e=0.02, We=300, He=2, DT=10; P1=(Q40,K2000) P2=(Q40,K10000) P3=(Q100,K10000) P4=(Q100,K2000)",
+      "note": "P1/P3/P4 are sawtooth periodic retreat; P2 is small-amplitude oscillation about Wde~295 (the dynamic-equilibrium region of Fig 10a)."
+    },
+    "fig10a_*.csv": {
+      "page_index_0based": 14,
+      "figure": "Figure 10a - regime diagram mode boundaries in (Qow_max, K) space",
+      "params": "z=2mm/y, beta=0.001, Vd_max=100, alpha_e=0.02, We=300, He=2, DT=10",
+      "boundaries": "widthdrown_boundary = top of dark width-drowning band K(Qow_max); periodic_boundary = left edge of periodic/mixed transition Qow_max(K). Legend shades dark->light: height(black), width(dark gray), mixed(med gray), dyn.eq(light gray), periodic(white)."
+    },
+    "fig14a_*.csv": {
+      "page_index_0based": 18,
+      "figure": "Figure 14a - average barrier-shelf sediment exchange qt_bar vs Qow_max, K=2000, beta=0.001, varying SLR rate",
+      "params": "z4=4 mm/y (solid), z5=5 mm/y (dotted), z8=8 mm/y (dashed). qt_bar in m3/m/y, x=Qow_max 0-100."
+    },
+    "fig14b_*.csv": {
+      "page_index_0based": 18,
+      "figure": "Figure 14b - average barrier-shelf sediment exchange qt_bar vs Qow_max, K=4000, z=2 mm/y, varying back-barrier slope",
+      "params": "b1e-3=beta 0.001 (solid), b5e-4=beta 0.0005 (dotted), b1e-5=beta 0.00001 (dashed). qt_bar in m3/m/y, x=Qow_max 0-100."
+    },
+    "fig15_*.csv": {
+      "page_index_0based": 18,
+      "figure": "Figure 15 - time of barrier drowning vs Qow_max for several K",
+      "params": "Vd_max=200, alpha_e=0.015, beta=0.001, We=300, He=1, DT=15, zdot=0.003; K=10000,3500,3100,3000,2000",
+      "note": "Drowning time rises in the height-drowning regime (low Qow), peaks ~700-750 y near Qow~17-18, then falls in the width-drowning regime; high-K curves spike to the run window (no drowning) at high Qow."
+    }
+  }
+}

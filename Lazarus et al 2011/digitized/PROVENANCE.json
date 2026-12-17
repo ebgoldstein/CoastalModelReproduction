@@ -1,0 +1,32 @@
+{
+  "_note": "Curves/markers read off the Lazarus et al. 2011 PDF figures by eye against the printed axes/contour labels. PDF pages are 0-indexed.",
+  "pdf": "Lazarus et al 2011.pdf",
+  "fig1_slice_theta0p05.csv": {
+    "figure": "Fig. 1 (page 3)",
+    "what": "optimal tau vs gamma read along the theta=0.05 vertical (contour crossings)",
+    "method": "contour-label crossings"
+  },
+  "fig1_slice_gamma0p5.csv": {
+    "figure": "Fig. 1 (page 3)",
+    "what": "optimal tau vs theta read along the gamma=0.5 horizontal (contour crossings)",
+    "method": "contour-label crossings"
+  },
+  "fig2a_tau_time.csv": {
+    "figure": "Fig. 2 A(ii) (page 4)",
+    "what": "nourishment-interval choice vs time, all towns identical (15->10)"
+  },
+  "fig2b_tau_time_middle.csv": {
+    "figure": "Fig. 2 B(ii) (page 4)",
+    "what": "nourishment-interval choice vs time for the perturbed middle town"
+  },
+  "fig5_corr_1yr.csv / _2yr / _3yr / _4yr": {
+    "figure": "Fig. 5 (page 7)",
+    "what": "forecast-observation correlation vs number of near neighbors, 1-4 yr horizons",
+    "method": "curve shape read against gridlines"
+  },
+  "fig6_bifurcation_upper.csv / _lower.csv": {
+    "figure": "Fig. 6 (page 7)",
+    "what": "upper / lower envelope of the tau-state dot cloud vs gamma_r",
+    "method": "dot-cloud envelope read against ticks"
+  }
+}
