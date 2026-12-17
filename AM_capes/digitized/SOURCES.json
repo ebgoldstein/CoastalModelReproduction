@@ -1,0 +1,81 @@
+{
+  "fig4_diffusivity_psi.csv": {
+    "source": "Ashton & Murray 2006a (JGR-ES Part 1), Figure 4, p.5 (PDF page index 4)",
+    "y_axis": "psi = angle-dependence of shoreline diffusivity (curly-bracket term of Eq. 8), normalized so psi(0)=1",
+    "x_axis": "deepwater relative wave angle (phi0 - theta), degrees",
+    "method": "DATA coordinates read directly off the published smooth curve against gridlines (0/15/30/45/60/75/90 deg; 1/0.5/0/-0.5/-1). Curve crosses zero at the transport-maximizing angle ~42.4 deg, reaches minimum ~-0.8 near 78 deg, and rises back toward 0 near 90 deg.",
+    "notes": "Exact analytic function; the model curve is computed from Eq.8, not fit. Same curve as 06b Figure 2c (CERC)."
+  },
+  "fig3c_qs_deepwater.csv": {
+    "source": "Ashton & Murray 2006a Figure 3c, p.4 (PDF page index 3); matches 06b Figure 2b CERC curve",
+    "y_axis": "relative alongshore sediment transport Qs (deepwater-angle form, Eq. 5), normalized to max",
+    "x_axis": "deepwater relative wave angle (phi0 - theta), degrees",
+    "method": "DATA coordinates read off the published deepwater-waves (solid) curve; max near 42-45 deg, zero at 0 and 90 deg."
+  },
+  "fig3c_qs_breaking.csv": {
+    "source": "Ashton & Murray 2006a Figure 3c (breaking-waves dashed curve) and Table 1, p.4 (PDF page index 3)",
+    "y_axis": "relative alongshore sediment transport Qs (breaking-wave form, Eq. 1), normalized to max",
+    "x_axis": "breaking relative wave angle (phi_b - theta), degrees",
+    "method": "From Table 1 (breaking angle, Qs/max) for swell H0=2 m, T=10 s. The breaking-waves curve in Fig 3c is this same transport plotted vs the refracted breaking angle; it only reaches ~16 deg and peaks at ~14 deg breaking angle, while the deepwater curve peaks at 45 deg.",
+    "notes": "Used to validate refract_to_breaking + qs_breaking; the breaking-angle frame compresses the curve relative to the deepwater frame."
+  },
+  "table1_Hb.csv": {
+    "source": "Ashton & Murray 2006a Table 1, p.4 (PDF page index 3)",
+    "y_axis": "breaking wave height Hb (m)",
+    "x_axis": "deepwater relative wave angle (phi0 - theta), degrees",
+    "method": "Transcribed directly from Table 1 (swell H0=2 m, T=10 s, depth-limited breaking, refraction over shore-parallel contours).",
+    "values": "deg: 0,15,30,45,60,75,89 -> Hb: 2.38,2.35,2.26,2.09,1.82,1.40,0.47"
+  },
+  "table1_breaking_angle.csv": {
+    "source": "Ashton & Murray 2006a Table 1, p.4 (PDF page index 3)",
+    "y_axis": "breaking relative angle (phi_b - theta), degrees",
+    "x_axis": "deepwater relative wave angle (phi0 - theta), degrees",
+    "method": "Transcribed from Table 1. Maximum alongshore transport occurs when waves break at ~14 deg.",
+    "values": "deg: 0,15,30,45,60,75,89 -> phi_b-theta: 0.0,5.5,10.4,14.2,16.3,15.9,9.4"
+  },
+  "table1_qs_rel.csv": {
+    "source": "Ashton & Murray 2006a Table 1, p.4 (PDF page index 3)",
+    "y_axis": "Qs / max(Qs)",
+    "x_axis": "deepwater relative wave angle (phi0 - theta), degrees",
+    "method": "Transcribed from Table 1.",
+    "values": "deg: 0,15,30,45,60,75,89 -> Qs/max: 0.0,0.53,0.90,1.00,0.80,0.40,0.02"
+  },
+  "fig10_wavelength_fit.csv": {
+    "source": "Ashton & Murray 2006a Figure 10 (left panel), p.12 (PDF page index 11)",
+    "relation": "published power-law fit lambda(km) = 0.090 * t(days)^0.45 (A=0.5, U=0.6, 2500 cells, dW=100 m, dt=0.1 day)",
+    "method": "Power-law equation printed on the figure (y = 0.090 x^0.45); sampled over 10^2..10^5 days. The exponent 0.45 is the quantitative validation target."
+  },
+  "fig10_aspect_ratio.csv": {
+    "source": "Ashton & Murray 2006a Figure 10 (right panel), p.12 (PDF page index 11)",
+    "y_axis": "aspect ratio = peak-to-trough cross-shore amplitude / wavelength (11-pt running average, dashed curve)",
+    "x_axis": "time (days), log scale",
+    "method": "DATA coordinates read off the dashed 11-pt running-average curve against the axes (x log 10^2..10^5; y linear 0..0.15). Rises from ~0.02 at t=100 d to a plateau ~0.085 by t~10^4-10^5 d.",
+    "notes": "Same A=0.5, U=0.6 simulation as the wavelength panel. The plateau aspect ratio ~0.085 is the quantitative validation target."
+  },
+  "06b_table1_maximizing_angles": {
+    "source": "Ashton & Murray 2006b (JGR-ES Part 2), Table 1, p.2 (PDF page index 1)",
+    "content": "Maximizing relative wave angles (deg) for five transport formulae, used as the quantitative validation target for 06b Figure 2 a/b reproduced by qs_formula_vs_breaking / qs_formula_vs_deepwater in model.py.",
+    "values_breaking_then_deepwater": {
+      "CERC": [45, 42], "Kamphuis": [45, 34], "Bailard": [45, 52],
+      "Deigaard": ["N/A", 50], "Hypothetical": [90, 46]
+    },
+    "formulae": {
+      "CERC": "Qs ~ Hb^(5/2) cos(phi_b-theta) sin(phi_b-theta)",
+      "Kamphuis": "Qs ~ (2.27 m^0.75 d50^-0.25 T^1.5) Hb^2 cos^0.6(phi_b-theta) sin^0.6(phi_b-theta)",
+      "Bailard": "Qs ~ [0.05 + 2.6 sin^2(2(phi_b-theta)) + 0.007 umb/W] Hb^(5/2) cos(phi_b-theta) sin(phi_b-theta)",
+      "Deigaard": "Qs/Qmax = ( sin{ 2(phi0-theta)[1 - 0.4 ((phi0-theta)/90)(1 - (phi0-theta)/90)] } )^(5/2), defined for deepwater angle",
+      "Hypothetical": "Qs ~ C_hyp Hb^(5/2) sin(phi_b-theta), no breaking maximum"
+    },
+    "notes": "Transcribed directly from the table (umb/W small-term dropped from Bailard angle shape). Model reproduces breaking maxima exactly (45/45/45/90) and deepwater maxima to within a few deg (CERC 42.5, Bailard 53, Deigaard 50; Kamphuis & Hypothetical a few deg off because the exact deepwater max depends on the refraction Hb(angle) curve)."
+  },
+  "nature2001_fig3_cases": {
+    "source": "Ashton, Murray & Arnault 2001 (Nature 414), Figure 3 a-f, p.298 (PDF page index 2)",
+    "content": "(U=alpha, A=beta) parameters, cell width, and snapshot times read off the figure for the plan-view model evolution reproduced by fig_nature.",
+    "values": "a: single 55 deg wave, beta=0.5, 100 m cells, t=3,55 yr; b: alpha=0.8 beta=0.8, 100 m, t=14,27,45,55 yr; c: alpha=0.6 beta=0.5, 100 m, t=27,55,83,110 yr; d: alpha=0.7 beta=0.6, 100 m, t=27,55,83,110 yr; e: cuspate spit alpha=0.6 beta=0.7, 1000 m cells, t=87 yr; f: cape field alpha=0.7 beta=0.57, 1000 m cells, t=11000 yr."
+  },
+  "06a_fig9_morphology_cases": {
+    "source": "Ashton & Murray 2006a Figure 9 caption + panels, p.11 (PDF page index 10)",
+    "content": "(U,A) and snapshot times for the morphology stacks reproduced by fig_morphologies.",
+    "values": "b: SW A=0.65 U=0.55, t~3,6,9,11,14,17,20 yr; c: subtle C A=0.5 U=0.6; d: pronounced C A=0.5 U=0.7; e: flying spits S A=0.7 U=0.65; f: reconnecting spits R A=0.7 U=0.6; e,f times ~3,6,11,22 yr. Phase-diagram (panel a) classification read cell-by-cell off the figure."
+  }
+}
