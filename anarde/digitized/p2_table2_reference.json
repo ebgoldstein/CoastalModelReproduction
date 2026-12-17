@@ -1,0 +1,31 @@
+{
+  "status_quo": {
+    "drown_pct": 81,
+    "drown_time_mean": 92,
+    "comm_abandon_mean": 137,
+    "comm_nourish_interval": 3.06,
+    "road_mid_abandon_mean": 57,
+    "road_right_abandon_mean": 133
+  },
+  "status_quo_storminess": {
+    "drown_pct": 70,
+    "drown_time_mean": 97,
+    "comm_nourish_interval": 2.83,
+    "road_mid_abandon_mean": 81,
+    "road_right_abandon_mean": 155
+  },
+  "preemptive": {
+    "drown_pct": 54,
+    "drown_time_mean": 127,
+    "comm_abandon_mean": 137,
+    "comm_nourish_interval": 2.58,
+    "road_right_abandon_mean": 125
+  },
+  "preemptive_storminess": {
+    "drown_pct": 20,
+    "drown_time_mean": 144,
+    "comm_nourish_interval": 2.06,
+    "road_right_abandon_mean": 158
+  },
+  "source": "[P2] Anarde Part 2, Table 2"
+}

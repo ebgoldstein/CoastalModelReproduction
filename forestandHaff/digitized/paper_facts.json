@@ -1,0 +1,46 @@
+{
+  "source": "Forrest & Haff 1992, Science 255(5049):1240-1243",
+  "repose_angle_deg": 34.0,
+  "impact_angle_deg": 11.5,
+  "impact_speed_m_s": 3.0,
+  "mean_ejecta_per_impact_fig1": 4.4,
+  "mean_ejecta_range": [
+    0,
+    22
+  ],
+  "mean_ejecta_angle_deg": 64.0,
+  "mean_ejecta_angle_range": [
+    40,
+    130
+  ],
+  "mean_ejection_velocity_m_s": 0.35,
+  "ejection_velocity_range": [
+    0.3,
+    1.5
+  ],
+  "fig1_amplitude_cm": 2.3,
+  "natural_wavelength_cm": [
+    7,
+    14
+  ],
+  "natural_amplitude_cm": [
+    0.5,
+    1.0
+  ],
+  "grain_diameter_cm": [
+    0.02,
+    0.04
+  ],
+  "splash_sand_diameter_mm": 0.23,
+  "supercritical_n_ejecta": 2.4,
+  "sensitivity_n_range": [
+    1.2,
+    5.4
+  ],
+  "fig1_panels_impacts": {
+    "A": 100,
+    "B": 130,
+    "C": 160,
+    "D": 180
+  }
+}

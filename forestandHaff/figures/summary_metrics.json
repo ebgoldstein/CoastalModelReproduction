@@ -1,0 +1,106 @@
+{
+  "fig1_stages": [
+    {
+      "stage": "A: nascent ripples",
+      "impacts": 4000,
+      "wavelength_cells": 71.4,
+      "wavelength_cm": 1.64,
+      "amplitude_cells": 5.4,
+      "amplitude_cm": 0.12,
+      "n_crests": 7
+    },
+    {
+      "stage": "B: growing/merging",
+      "impacts": 9000,
+      "wavelength_cells": 100.0,
+      "wavelength_cm": 2.3,
+      "amplitude_cells": 8.3,
+      "amplitude_cm": 0.19,
+      "n_crests": 5
+    },
+    {
+      "stage": "C: well-developed",
+      "impacts": 18000,
+      "wavelength_cells": 125.0,
+      "wavelength_cm": 2.88,
+      "amplitude_cells": 13.3,
+      "amplitude_cm": 0.31,
+      "n_crests": 4
+    },
+    {
+      "stage": "D: mature + merger",
+      "impacts": 34000,
+      "wavelength_cells": 166.7,
+      "wavelength_cm": 3.83,
+      "amplitude_cells": 18.1,
+      "amplitude_cm": 0.42,
+      "n_crests": 3
+    }
+  ],
+  "fig1_coarsening_metrics": {
+    "n": 4,
+    "rmse": 0.6291528696058956,
+    "max_abs": 1.166666666666666,
+    "pct_of_range": 41.943524640393036
+  },
+  "fig2": {
+    "fig2A_amplitude_cells": 29.1,
+    "fig2A_hiatus_epochs": [
+      66,
+      106
+    ],
+    "fig2B_migration_phase1_cells_per_2000": 18.0,
+    "fig2B_migration_phase2_cells_per_2000": -13.0,
+    "fig2B_migration_reversed": true
+  },
+  "fig3": {
+    "amplitude_cells": 26.7,
+    "wavelength_cells": 133.3,
+    "n_crests": 3,
+    "climb_continuous_fraction": 0.865
+  },
+  "coarsening_migration": {
+    "impacts": [
+      1000,
+      2000,
+      4000,
+      8000,
+      16000,
+      32000,
+      64000
+    ],
+    "wavelength_cells_mean": [
+      34.2,
+      43.4,
+      63.3,
+      70.2,
+      115.0,
+      158.3,
+      183.3
+    ],
+    "amplitude_cells_mean": [
+      2.6,
+      3.1,
+      4.2,
+      6.1,
+      9.8,
+      15.9,
+      19.6
+    ],
+    "migration_x": [
+      4000,
+      8000,
+      16000,
+      32000
+    ],
+    "migration_cells_per_impact_mean": [
+      0.00867,
+      0.00827,
+      0.0068,
+      0.00547
+    ],
+    "wavelength_saturates": true,
+    "migration_positive_downwind": true
+  },
+  "runtime_seconds": 162.0
+}

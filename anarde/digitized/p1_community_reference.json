@@ -1,0 +1,11 @@
+{
+  "I_residential_nourish_interval_yr": 33,
+  "I_commercial_nourish_interval_yr": 40,
+  "commercial_bg_erosion_nourish_interval_yr": 9,
+  "III_commercial_abandon_yr": 83,
+  "III_residential_abandon_yr": 160,
+  "IV_commercial_abandon_yr": 518,
+  "IV_commercial_bg_abandon_yr": 529,
+  "IV_commercial_drown_yr": 580,
+  "source": "[P1] Anarde Part 1, sec 3.2 text + Figs 5,6"
+}

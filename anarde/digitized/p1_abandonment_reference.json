@@ -1,0 +1,17 @@
+{
+  "II_3m_abandon_yr": 522,
+  "III_3m_abandon_yr": 131,
+  "III_2m_abandon_yr": 135,
+  "II_relocations": {
+    "1m": 7,
+    "2m": 5,
+    "3m": 3
+  },
+  "II_dune_rebuilds": {
+    "1m": 21,
+    "2m": 10,
+    "3m": 5
+  },
+  "II_3m_minus_1m_extra_years": 128,
+  "source": "[P1] Anarde Part 1, sec 3.1 text + Figs 3,4"
+}
