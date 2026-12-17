@@ -1,0 +1,14 @@
+{
+  "source_pdf": "Roelvink et al 2009.pdf",
+  "method": "render PDF page at 400 dpi, crop panel, read off DATA coordinates against axis ticks/gridlines",
+  "series": {
+    "lip11d_bathy.csv": "Fig 2 (page index 6) top-left panel: bed level (solid line), x[m] vs z[m] above flume floor",
+    "lip11d_HrmsHI_meas.csv": "Fig 2 middle-left: measured (circles) HF rms wave height",
+    "lip11d_setup_meas.csv": "Fig 2 top-right: measured (circles) mean water level (setup)",
+    "lip11d_HrmsLO_meas.csv": "Fig 2 middle-right: measured (circles) LF (infragravity) rms wave height",
+    "lip11d_UrmsHI_meas.csv": "Fig 2 bottom-left: measured (circles) HF orbital velocity",
+    "lip11d_UrmsLO_meas.csv": "Fig 2 bottom-right: measured (circles) LF orbital velocity",
+    "lip11d_prof_0h.csv": "Fig 4 (page index 7) 8-hr panel: 0-hr initial bed profile (black line)",
+    "lip11d_prof_8h_meas.csv": "Fig 4 8-hr panel: 8-hr measured bed profile (solid blue line)"
+  }
+}

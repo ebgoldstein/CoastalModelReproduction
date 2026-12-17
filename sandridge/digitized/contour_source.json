@@ -1,0 +1,38 @@
+{
+  "source": "Calvete et al. (2001), JGR Oceans 106(C5), 9311-9325",
+  "method": "PDF pages rendered with tools.digitize.render_pdf_page; figure blocks/panels cropped and saved as *_published*.png reference images for side-by-side overlay; locus CSVs read off the contour ridge and anchored to the text-quoted k* values and the Fig 4 dispersion peaks.",
+  "published_reference_images": {
+    "fig3_published.png": "page index 6, Fig 3 contour Omega_r(k,alpha) storm beta=1",
+    "fig5_published_all.png": "page index 7, Fig 5 panels a,b,c (storm preferred-mode patterns)",
+    "fig6_published.png": "page index 8, Fig 6 contour Omega_r(k,alpha) fair weather beta=0",
+    "fig7_published_all.png": "page index 9, Fig 7 panels a,b,c,d (fair-weather patterns)",
+    "fig8_published.png": "page index 10, Fig 8 contour Omega_r(k,beta) Dutch alpha=-0.44"
+  },
+  "fig3": {
+    "page": 6,
+    "axes": "x=k (0-20), y=alpha (-1..1)",
+    "beta": 1.0,
+    "levels": [0.0, 0.02, 0.04, 0.06, 0.08, 0.1, 0.12],
+    "structure": "growth maxima near alpha=+-1; zero-growth band near alpha~-0.1..0; for alpha>0 sharp low-k modes (k~1.5); for alpha<0 broad k~5-9 SFCR modes. Text: alpha=-0.44 -> k*=8.5.",
+    "locus_csv": "fig3_locus_kpref_vs_alpha.csv",
+    "locus_provenance": "max-growth k* read from the contour ridge, cross-checked vs Fig 4 dispersion peaks and the text k*=8.5 at alpha=-0.44."
+  },
+  "fig6": {
+    "page": 8,
+    "axes": "x=k (0-20), y=alpha (-1..1)",
+    "beta": 0.0,
+    "levels": [0.4, 0.8, 1.2, 1.6, 2.0, 2.4],
+    "normalization": "paper rescales growth so alpha=0 <-> 1 (e-folding 750 yr); STRUCTURE compared, not absolute labels",
+    "structure": "nearly symmetric about alpha=0; regimes |a|~1->k~3, |a|~0.5->k~8, |a|~0->k~10 (central tongue to high k).",
+    "locus_csv": "fig6_locus_kpref_vs_alpha.csv"
+  },
+  "fig8": {
+    "page": 10,
+    "axes": "x=k (0-20), y=beta (0..1)",
+    "alpha": -0.44,
+    "levels": [0.0, 0.02, 0.04, 0.06, 0.08],
+    "structure": "beta=0 max ~0.08 at k~8-9; growth decreases as beta->1 (storm), SFCR peak shifting to k~6-8; closed 0.02 contour near the top.",
+    "locus_csv": "fig8_locus_kpref_vs_beta.csv",
+    "note": "Model's fastest fair-weather (low-beta) mode is a low-k branch (k~3.5), so the model locus tracks low k at small beta while the paper tracks k~8.5 (see README discrepancies #2)."
+  }
+}

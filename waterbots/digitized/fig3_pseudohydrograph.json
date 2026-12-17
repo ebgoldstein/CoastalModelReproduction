@@ -1,0 +1,10 @@
+{
+  "source": "Haff (2001), 'Waterbots', Fig. 3, p.253 (PDF page index 17 in Waterbots.pdf)",
+  "title": "Pseudo-hydrograph for Gower Gulch - Furnace Creek",
+  "xlabel": "Cell Count (waterbot travel distance, # cells traversed)",
+  "ylabel": "Frequency (number of waterbots arriving at outlet)",
+  "method": "Rendered page at 300 dpi, cropped figure, read DATA coordinates directly off the chart gridlines (x ticks every 50 from 0-350; y ticks every 50 from -50 to 250).",
+  "notes": "Model output, but computed on the REAL 1:24000 Furnace Creek USGS quadrangle DEM (field data not contained in the scanned chapter). Reproduced here only for curve SHAPE comparison (rising limb, two humps = Gower Gulch + distant Furnace Creek drainages, abrupt falling limb). The chapter (p.253) describes exactly this two-peak structure. Our model is run on a synthetic Black-Mountains-like DEM, so absolute cell counts differ; comparison is of the normalised distribution shape.",
+  "x_units": "cells",
+  "y_units": "count"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "Calvete et al. (2001), JGR Oceans 106(C5), 9311-9325",
+  "figure": "Figure 4 (page 6 / p.9317): growth rate Omega_r and migration speed c vs k, storm (beta=1), Dutch-shelf params; 5 curves alpha=-0.8,-0.4,0,0.4,0.8.",
+  "method": "PDF page 6 rendered 400 dpi, panels cropped & viewed; curve values read off printed gridlines (x:0-20; growth y:0-0.12 step .02; migration y:-1..1 step .5).",
+  "curves": {
+    "alpha=-0.8": "solid",
+    "alpha=-0.4": "dotted",
+    "alpha=0": "long-dash",
+    "alpha=0.4": "dash-dot",
+    "alpha=0.8": "dash-dot-dot"
+  },
+  "notes": "Migration curves are near-flat plateaus at c ~= alpha for k>~2 (ridges migrate with the steady current). Negative-alpha growth curves are single broad peaks ~k=7-8; positive-alpha curves have a sharp low-k peak (k~1.5) typical of upcurrent-rotated/tidal modes."
+}
