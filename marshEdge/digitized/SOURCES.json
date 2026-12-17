@@ -1,0 +1,29 @@
+{
+  "paper": "Leonardi & Fagherazzi (2014), 'How waves shape salt marshes', Geology v.42 no.10 p.887-890, doi:10.1130/G35751.1",
+  "pdf": "Leonardi and Fagherazzi 2014.pdf",
+  "method": "Pages rendered at 200 dpi with tools.digitize.render_pdf_page, cropped to each figure, data coordinates read off by eye against the printed axis gridlines/tick labels.",
+  "series": {
+    "fig3A_highP_published.csv": {
+      "source": "Figure 3A (page index 1). Model-generated frequency-magnitude distribution, HIGH wave power.",
+      "axes": "x = n (number of eroded cells), linear 0-60; y = N(n) (number of events), linear 0-75",
+      "note": "Gaussian-shaped scatter, peak ~N=46 at n~28. Points digitized; the gray curve is the paper's Gaussian fit."
+    },
+    "fig3B_lowP_published.csv": {
+      "source": "Figure 3B (page index 1). Model-generated frequency-magnitude distribution, LOW wave power.",
+      "axes": "x = n, log 10^0-10^2; y = N(n), log 10^0-10^2",
+      "note": "Power-law / heavy-tailed scatter on log-log axes. Points digitized."
+    },
+    "fig3B_lowP_fitline_published.csv": {
+      "source": "Figure 3B fitted gray line endpoints.",
+      "axes": "log-log",
+      "slope_loglog": -1.36,
+      "note": "Paper calls this a 'logarithmic frequency magnitude distribution'. Endpoints ~(4,95)-(100,1.2) give log-log slope ~ -1.36. Paper's discussion cites the FIELD-data slope (Refuge North) ~1.53, close to invasion percolation."
+    },
+    "fig4_time_vs_dr_published.csv": {
+      "source": "Figure 4 (page index 2). Model output: time to erode half the domain vs resistance-range Dr_i, at P=0.1.",
+      "axes": "x = Dr_i, linear 0-1; y = ln(tau_i/tau_1), linear -8 to -2",
+      "note": "tau normalized by tau at Dr_i=1. Small Dr_i (uniform resistance) erodes fast (ln~-7.5); large Dr_i erodes slower (ln~-2.3)."
+    }
+  },
+  "out_of_scope": "Figure 1 (sketch), Figure 5 (real field-site wave-exposure data), Figs DR1/DR2 (data repository)."
+}

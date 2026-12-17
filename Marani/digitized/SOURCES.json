@@ -1,0 +1,23 @@
+{
+  "source": "Marani et al. 2010 JGR (doi:10.1029/2009JF001600); Marani et al. 2007 GRL (doi:10.1029/2007GL030178) + Aux Material; wave physics from Carniello et al. 2005 JGR-ES (doi:10.1029/2004JF000232)",
+  "method": "render_pdf_page @200dpi -> read DATA coordinates off gridlines / against captions. tau(D) curves color-extracted with axis calibration (x:depth 0-4 m, y:tau 0-1 Pa). dz/dt and bifurcation/equilibria branches read off published curves; labeled equilibrium z-values and threshold R-values taken from figure captions/text as exact checkpoints.",
+  "tidal_range_note": "Marani 2010 uses 2H=1 m (H=0.50 m); Marani 2007 uses 2H=1.48 m (H=0.74 m). Files prefixed m2007_ are the 2007 (H=0.74) case; all others are 2010 (H=0.50).",
+  "files": {
+    "fig2a_tau_Uw*.csv": "2010 Fig 2a tau(D) vs water depth per wind speed Uw (4,5,10,15,20 m/s). Peaks ~0.34/0.47/0.68/0.80/0.85 Pa at D~1.4/1.3/1.1/1.0/1.0 m; tail ~0.05 Pa at D=4.2 m.",
+    "fig5a_QS_spartina.csv": "2010 Fig 5a settling flux QS(z), Spartina; ~10.2 mm/yr flat for z<-H, ->0 at z=H.",
+    "fig5b_QT_spartina.csv / fig5b_QT_multispecies.csv": "2010 Fig 5b trapping flux QT(z), intertidal z in [0,0.5]; Spartina peaks ~0.47 mm/yr at z=0+, multispecies ~0.25.",
+    "fig5c_QO_*.csv": "2010 Fig 5c organic flux QO(z)=gamma*B; multispecies (dashed) and Spartina (solid).",
+    "fig5d_E_nobiology.csv": "2010 Fig 5d erosion E(z) no-biology envelope; peak ~25.5 mm/yr at z~-1.1 m.",
+    "fig6a_QS_U002.csv / fig6c_QSQT_U002.csv": "2010 Fig 6a/6c QS and QS+QT at U=0.02 m/s, z in [-0.5,0.5]; ~10.5 -> 0.",
+    "fig6e_QT_U010_spartina.csv": "2010 Fig 6e QT(z) at U=0.10 m/s, Spartina; peaks ~5 mm/yr (10x the U=0.02 value).",
+    "fig7a_dzdt_multispecies_C20.csv": "2010 Fig 7a dz/dt vs z, multispecies C0=20, R=3.5; full curve.",
+    "fig7a_equilibria_*.csv / fig7b_equilibria_*.csv": "2010 Fig 7 caption equilibria (zeros of dz/dt): multispecies C0=20 z=-2.0,0.31; C0=10 z=-2.27,-0.15. Spartina C0=20 z=-2.0,0.28; C0=10 z=-2.27,-0.15,0.15.",
+    "fig8a_marsheq_vs_gamma_spartina.csv / fig8b_...multispecies.csv": "2010 Fig 8 caption: marsh equilibrium z vs gamma. Spartina gamma=1/2/3e-3 -> z=0.23/0.28/0.31. Multispecies -> z=0.23/0.32/0.42.",
+    "fig9a_marsh_stable.csv / fig9a_subtidal_stable.csv": "2010 Fig 9a multispecies stable branches z_eq vs R; subtidal fold at R~-14.9 (z~-1.1); marsh->tidal-flat (z=0) at R~5.4; subtidal disappears R~10.1.",
+    "fig9b_marsh_stable.csv": "2010 Fig 9b Spartina marsh stable branch z_eq vs R (upper limit ~7.2).",
+    "fig9c_nobiology_thresholds.csv": "2010 Fig 9c no-biology: marsh equilibrium exists only 0<R<3.5 (text).",
+    "fig10_ms_subtidal_R35.csv / fig10_ms_marsh_R35.csv / fig10_sp_marsh_R35.csv": "2010 Fig 10 z_eq vs C0, R=3.5; multispecies subtidal & marsh branches, Spartina marsh branch (onset C0~6 Spartina, ~14 multispecies).",
+    "fig11_hysteresis_thresholds.csv": "2010 Fig 11 (Spartina) hysteresis: marsh->tidal-flat at R=7.2 mm/yr; tidal-flat->marsh recovery at R=5.5 mm/yr.",
+    "m2007_fig1b_subtidal_stable.csv / m2007_fig1b_marsh_stable.csv": "2007 GRL Fig 1B bifurcation z_eq vs R (H=0.74 m); subtidal stable z=-2.14 at R=3.5; marsh stable z~0.30; marsh upper limit R~3.9; subtidal gone R~7.2-7.7."
+  }
+}
