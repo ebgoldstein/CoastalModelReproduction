@@ -1,0 +1,15 @@
+{
+  "source": "Lazarus & Armstrong 2015 GSA DR 2015130, Figure DR4B (numerical model)",
+  "pdf": "2015130.pdf",
+  "page_index": 5,
+  "method": "numeric value labels printed on each bar, read directly: K=1.0, c=0.70, R=0.45, qwmin=0.86, a=0.88.",
+  "param_order": [
+    "K",
+    "c",
+    "R",
+    "qwmin",
+    "a"
+  ],
+  "quantity": "normalized standard deviation of the power spectra from varying each parameter in turn (sensitivity).",
+  "note": "K (diffusivity) most sensitive (1.0); R least (0.45)."
+}

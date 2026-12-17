@@ -1,0 +1,9 @@
+{
+  "source": "Lazarus & Armstrong 2015 GSA Data Repository 2015130, Figure DR6 (numerical model)",
+  "pdf": "2015130.pdf",
+  "page_index": 7,
+  "method": "page rendered at 400 dpi; cropped; 12 filled-circle markers (berm height 0.25..3.0 mm at 0.25 spacing) read by eye against axis gridlines (y: 50..300 mm, x: 0..3 mm).",
+  "quantity": "ensemble-mean scale of maximum (dominant) washover wavelength vs barrier/berm height Zb",
+  "params": "I=J=140 (~5mm cells), K=0.3, c=0.25, R=20, qwmin=0.02, a=0.02, b=0.2, T=1; 30 trials/height",
+  "note": "gray envelope = +/-1SD (not digitized). Trend (monotonic increase) is the reproduction target; absolute mm are arbitrary units."
+}

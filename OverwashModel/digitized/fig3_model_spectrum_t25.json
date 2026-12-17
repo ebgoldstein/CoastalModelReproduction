@@ -1,0 +1,10 @@
+{
+  "source": "Lazarus & Armstrong 2015 Geology, Fig 3 panel J (numerical model, t=25)",
+  "pdf": "Lazarus and Armstrong 2015.pdf",
+  "page_index": 2,
+  "method": "rendered page at 450 dpi; panel J frame at abs px x=[721,1224] (10^1..10^3 mm), y=[3911,4393]; filled-circle markers detected by binary erosion + centroid, supplemented by eye for lowest-left markers; rowpix mapped to log power over ~2.2 decades (top=1e4).",
+  "reported_dominant_wavelength_mm": 100,
+  "x_axis": "alongshore scale (mm), log, 10^1..10^3; spectra computed 20-280 mm base-2 per caption",
+  "y_axis": "spectral power = mean wavelet-transform variance, log (relative)",
+  "note": "Quantitative target is the dominant-wavelength PEAK ~100 mm (paper text & Fig DR4). Digitized peak is broad over ~100-135 mm."
+}
